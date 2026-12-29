@@ -32,6 +32,7 @@ If you want to help with translations, open a [Pull Request](https://github.com/
 * Dutch by [AnonymousWP](https://github.com/AnonymousWP)
 * German by [peat80](https://github.com/peat80)
 * Hebrew by [electriquo](https://github.com/electriquo)
+* Hindi by [imsahilansarii](https://github.com/imsahilansarii)
 * Hungarian by [gidano](https://github.com/gidano)
 * Indonesian by [HazakuraID](https://github.com/HazakuraID)
 * Italian by [NicKoehler](https://github.com/NicKoehler)
